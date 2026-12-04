@@ -245,7 +245,7 @@ model, fitur_lengkap = load_model()
 df_hist = load_historical_data()
 
 with st.sidebar:
-    st.image("D:\karhutla\logo karhutla.png", width=64)
+    st.image("logo karhutla.png", width=64)
     st.title("SiagaKarhutla AI")
     st.caption("Sistem Peringatan Dini Kebakaran Hutan & Lahan Kalimantan Barat")
 
