@@ -59,7 +59,7 @@ LABEL_FITUR = {
 }
 
 MODEL_PATH = "model_rf_karhutla_v3_binary.joblib"
-DATA_HIST_PATH = "data/dataset_karhutla_kalbar_final.csv"
+DATA_HIST_PATH = "dataset_karhutla_kalbar_final.csv"
 
 # ==============================================================================
 # FUNGSI PEMUATAN MODEL, REKAYASA FITUR & PENGAMBILAN DATA API
